@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lunch&Link - Conecta en tu hora de almuerzo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-900">
+
+  <!-- Hero -->
+  <section class="relative bg-gray-900 text-white">
+    <img src="https://img.freepik.com/foto-gratis/grupo-amigos-comiendo-restaurante_3537428.htm#fromView=search&page=1&position=22&uuid=5322f129-c37e-477a-8cac-acbf8eadda91&query=fotos+populares+expats+executives+working+eating+together" 
+         alt="Expats en Bruselas almorzando" 
+         class="absolute inset-0 w-full h-full object-cover opacity-50">
+    <div class="relative z-10 max-w-5xl mx-auto px-6 py-32 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6">Conecta en tu hora de almuerzo</h1>
+      <p class="text-lg md:text-2xl mb-8">Encuentros cortos para expatriados en Bruselas. Rompe la rutina, haz amigos y aprovecha tu tiempo.</p>
+      <a href="#form" class="bg-yellow-400 text-gray-900 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">Únete ahora</a>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-12">¿Por qué unirte a Lunch&Link?</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        
+        <div class="bg-gray-50 rounded-xl p-6 shadow hover:shadow-lg transition">
+          <img src="https://img.freepik.com/foto-gratis/mujer-negocios-pensativa-que-usa-ordenador-portatil-mientras-que-come-croissant_4299061.htm" 
+               alt="Networking rápido" class="rounded-lg mb-4">
+          <h3 class="text-xl font-semibold mb-2">Networking humano</h3>
+          <p>Conoce a otros expatriados en un ambiente relajado, lejos de los típicos eventos de networking.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6 shadow hover:shadow-lg transition">
+          <img src="https://img.freepik.com/foto-gratis/hombre-feliz-escribiendo-mensaje-computadora-portatil-mientras-toma-batido-fresco-restaurante-acera_9661789.htm" 
+               alt="Tiempo eficiente" class="rounded-lg mb-4">
+          <h3 class="text-xl font-semibold mb-2">Aprovecha tu tiempo</h3>
+          <p>Eventos de 60 minutos en tu hora de almuerzo: come, conversa y vuelve a tu rutina con energía.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6 shadow hover:shadow-lg transition">
+          <img src="https://img.freepik.com/foto-gratis/personas-comunicacion-tecnologia-ocio_9661823.htm" 
+               alt="Amistades reales" class="rounded-lg mb-4">
+          <h3 class="text-xl font-semibold mb-2">Crea amistades reales</h3>
+          <p>Construye relaciones que van más allá del trabajo y encuentra apoyo en tu nueva ciudad.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-12">Así se vive Lunch&Link</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <img src="https://img.freepik.com/foto-gratis/grupo-amigos-comiendo-restaurante_3537405.htm" class="rounded-lg shadow">
+        <img src="https://img.freepik.com/foto-gratis/grupo-amigos-comiendo-restaurante_3537380.htm" class="rounded-lg shadow">
+        <img src="https://img.freepik.com/foto-gratis/grupo-amigos-comiendo-restaurante_3537420.htm" class="rounded-lg shadow">
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario -->
+  <section id="form" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-6 text-center">Regístrate al próximo encuentro</h2>
+      <form action="AQUI_VA_TU_ENDPOINT" method="POST" class="bg-gray-50 p-8 rounded-xl shadow space-y-6">
+        
+        <div>
+          <label for="name" class="block text-left font-semibold mb-2">Nombre completo</label>
+          <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        </div>
+        
+        <div>
+          <label for="email" class="block text-left font-semibold mb-2">Email</label>
+          <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        </div>
+
+        <div>
+          <label for="message" class="block text-left font-semibold mb-2">Mensaje</label>
+          <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-yellow-400 text-gray-900 py-3 rounded-lg font-bold hover:bg-yellow-300 transition">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p class="mb-2">© 2025 Lunch&Link. Todos los derechos reservados.</p>
+    <p>Contacto: <a href="mailto:mariajesuscuellar2025@gmail.com" class="underline">mariajesuscuellar2025@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
